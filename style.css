@@ -61,11 +61,13 @@ body{
     color: #111;
 }
 
-.text3{
+a{
     font-family: "Figtree", sans-serif;
     font-size: 24px;
     font-style: normal;
     color: #111;
+    text-decoration: none;
+    font-weight: bolder;
 }
 
 a:hover{
