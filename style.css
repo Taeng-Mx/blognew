@@ -68,6 +68,10 @@ body{
     color: #111;
 }
 
+a:hover{
+    color: #f4d04e;
+}
+
 .text4{
     font-family: "Figtree", sans-serif;
     font-size: 16px;
